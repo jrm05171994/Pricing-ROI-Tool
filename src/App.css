@@ -1,0 +1,4 @@
+/* Tailwind handles all styling — this file intentionally left minimal */
+#root {
+  min-height: 100vh;
+}
